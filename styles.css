@@ -2,3 +2,46 @@
     margin: 0;
     padding: 0;
 }
+
+body{ 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.currency-container{
+    display: flex;
+    justify-content: space-between;
+}
+.currency-container select {
+    margin-left: 5px;
+}
+.container{
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+input, select, button{
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+button {
+    background-color: rgb(49, 121, 255);
+    border: none;
+    cursor: pointer;
+}
+
+.result-container{
+    margin-top: 15px;
+    font-size: 25px;
+    font-weight: bold;
+}
